@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>My Work</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+    <div class="bg"></div>
+    <img src="../img/HS.jpg.png" class="logo">
+
+
+ <nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>
+ </nav>
+</header>
+
+<h2 class="card-title"> These are some of my work</h2>
+<div class="container">
+  <div class="card">
+    
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Hala</p>
+</footer>
+
+</body>
+</html>
